@@ -118,3 +118,5 @@ DB::<span class="hljs-title function_ invoke__">transaction</span>(<span class="
 <span class="hljs-keyword">function</span> <span class="hljs-title function_">qualified</span>(<span class="hljs-params"></span>): namespace\string|\<span class="hljs-built_in">Exception</span> {}
 <span class="hljs-keyword">function</span> <span class="hljs-title function_">longer</span>(<span class="hljs-params"></span>): stringé|éstring|string2 {}
 <span class="hljs-keyword">function</span> <span class="hljs-title function_">qualified</span>(<span class="hljs-params"></span>): \Vendor\use\Exception {}
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">f</span>(<span class="hljs-params"></span>): useé {}
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">f</span>(<span class="hljs-params"></span>): éuse {}
